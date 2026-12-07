@@ -21,7 +21,7 @@
 		"prepublishOnly": "astro build"
 	},
 	"dependencies": {
-		"@astrojs/sitemap": "3.7.6",
+		"@astrojs/sitemap": "3.7.7",
 		"@octokit/core": "7.0.8",
 		"@playform/build": "0.3.6",
 		"@playform/compress": "0.2.6",
